@@ -165,9 +165,10 @@ If you use this model in your research or development, please cite following pap
 ```bibtex
 @inproceedings{behera2025CARLA,
   title={Collision avoidance analysis of an articulated heavy vehicle in CARLA},
-  author={Behera, Abhijeet and Kharrazi, Sogol and Frisk, Erik},
+  author={Behera, Abhijeet and Frisk, Erik and Kharrazi, Sogol},
   booktitle={The IAVSD International Symposium on Dynamics of Vehicles on Roads and Tracks},
-  year={2025}
+  year={2025},
+  doi={https://doi.org/10.1007/978-3-032-42825-7_26}
 }
 
 @article{behera2026twodimensional,
@@ -176,7 +177,8 @@ If you use this model in your research or development, please cite following pap
   journal = {Transportation Research Interdisciplinary Perspectives},
   volume = {39},
   pages = {102236},
-  year = {2026}
+  year = {2026},
+  doi = {https://doi.org/10.1016/j.trip.2026.102236}
 }
 ```
 Feel free to [email us](mailto:abhijeet.behera@vti.se) if you have any questions or notice any issues. If you have any suggestions for improvements or new features, we would be happy to hear from you.
